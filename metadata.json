@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Study Planner",
+  "description": "An interactive study planner that allows users to track their progress on various topics and generate in-depth explanations for each topic using AI. Progress is saved locally.",
+  "requestFramePermissions": []
+}
