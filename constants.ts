@@ -11,13 +11,17 @@ export const STUDY_PLAN: Subject[] = [
         "id": "gramatica",
         "name": "Gramática",
         "topics": [
-          "Frases", "Pontuação", "Sinais de Pontuação", "Relação entre palavras", "Fonemas e letras", "Substantivo", "Adjetivo",
-          "Separação de sílabas", "Artigo", "Numeral", "Encontros vocálicos", "Encontros consonantais e dígrafo", "Verbos",
-          "Tonicidade das palavras", "Sílaba tônica", "Sujeito e predicado", "Verbos intransitivos e transitivos",
-          "Verbos transitivos diretos e indiretos", "Uso da crase", "Pronomes", "Formas nominais", "Locuções verbais",
-          "Adjuntos adnominais e adverbiais", "Termos da oração", "Classes de palavras", "Concordância nominal",
-          "Regência verbal", "Vozes verbais", "Regência nominal"
-        ]
+  "Fonemas e letras","Separação de sílabas","Tonicidade das palavras",
+  "Sílaba tônica","Encontros vocálicos",
+  "Encontros consonantais e dígrafo","Frases","Pontuação",
+  "Sinais de Pontuação","Relação entre palavras","Classes de palavras",
+  "Substantivo","Artigo","Adjetivo","Numeral",
+  "Pronomes","Verbos","Formas nominais","Locuções verbais",
+  "Sujeito e predicado","Termos da oração",
+  "Adjuntos adnominais e adverbiais","Verbos intransitivos e transitivos",
+  "Verbos transitivos diretos e indiretos","Uso da crase","Regência verbal",
+  "Regência nominal","Concordância nominal","Vozes verbais"
+]
       },
       {
         "id": "linguagem",
