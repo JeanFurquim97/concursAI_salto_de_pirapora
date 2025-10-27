@@ -62,14 +62,20 @@ export const STUDY_PLAN: Subject[] = [
         "id": "raciocinio_logico",
         "name": "Raciocínio Lógico",
         "topics": [
-          "Problemas de raciocínio lógico", "Avaliação de sequência lógica e coordenação viso-motora", "Orientação espacial e temporal",
-          "Formação de conceitos", "Discriminação de elementos", "Reversibilidade", "Sequência lógica de números, letras, palavras e figuras",
-          "Problemas lógicos com dados, figuras e palitos",
-          "Compreensão do processo lógico que, a partir de um conjunto de hipóteses, conduz, de forma válida, a conclusões determinadas",
-          "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios",
-          "Deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações",
-          "Compreensão e elaboração da lógica das situações por meio de: raciocínio verbal, raciocínio matemático, raciocínio quantitativo e raciocínio sequencial"
-        ]
+  "Discriminação de elementos",
+  "Orientação espacial e temporal",
+  "Avaliação de sequência lógica e coordenação viso-motora",
+  "Sequência lógica de números, letras, palavras e figuras",
+  "Formação de conceitos",
+  "Reversibilidade",
+  "Problemas de raciocínio lógico",
+  "Problemas lógicos com dados, figuras e palitos",
+  "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios",
+  "Deduzir novas informações das relações fornecidas e avaliar as condições usadas para estabelecer a estrutura daquelas relações",
+  "Compreensão do processo lógico que, a partir de um conjunto de hipóteses, conduz, de forma válida, a conclusões determinadas",
+  "Compreensão e elaboração da lógica das situações por meio de: raciocínio verbal, raciocínio matemático, raciocínio quantitativo e raciocínio sequencial"
+]
+
       }
     ]
   },
