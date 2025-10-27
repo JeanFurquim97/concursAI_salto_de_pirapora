@@ -50,13 +50,13 @@ export const STUDY_PLAN: Subject[] = [
         "id": "matematica",
         "name": "Matemática",
         "topics": [
-          "Conjuntos", "Números naturais", "Sistemas de numeração", "Operações no conjunto dos números naturais",
-          "Múltiplos e divisores em N", "Radiciação", "Máximo divisor comum", "Mínimo múltiplo comum",
-          "Conjunto de números fracionários", "Operações fundamentais com números fracionários", "Problemas com números fracionários",
-          "Números decimais", "Introdução à geometria", "Medidas de comprimento, superfície, volume, capacidade e massa",
-          "Conjunto de números inteiros relativos", "Operações no conjunto dos inteiros", "Conjunto dos números racionais",
-          "Operações fundamentais com números racionais", "Problemas usando as quatro operações"
-        ]
+  "Conjuntos", "Sistemas de numeração","Números naturais","Operações no conjunto dos números naturais",
+  "Múltiplos e divisores em N","Máximo divisor comum","Mínimo múltiplo comum","Conjunto de números inteiros relativos",
+  "Operações no conjunto dos inteiros","Conjunto de números fracionários","Operações fundamentais com números fracionários",
+  "Problemas com números fracionários","Conjunto dos números racionais","Operações fundamentais com números racionais",
+  "Problemas usando as quatro operações","Números decimais","Radiciação","Introdução à geometria","Medidas de comprimento, superfície, volume, capacidade e massa"
+]
+
       },
       {
         "id": "raciocinio_logico",
